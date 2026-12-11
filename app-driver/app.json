@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "OjekKu Driver",
+    "slug": "ojekku-driver",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "android": {
+      "package": "com.ojekku.driver",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#101820"
+      },
+      "config": {
+        "googleMaps": {
+          "apiKey": "YOUR_GOOGLE_MAPS_API_KEY"
+        }
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "READ_MEDIA_IMAGES",
+        "READ_EXTERNAL_STORAGE",
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT",
+        "INTERNET"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "OjekKu Driver memerlukan izin lokasi untuk navigasi dan menerima order terdekat."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "OjekKu Driver memerlukan kamera untuk upload KTP, verifikasi wajah, dan scan QR Code customer."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "OjekKu Driver memerlukan akses foto untuk mengunggah foto KTP saat pendaftaran."
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "OjekKu Driver memerlukan autentikasi biometrik untuk keamanan mitra."
+        }
+      ]
+    ]
+  }
+}

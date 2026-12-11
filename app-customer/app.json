@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "OjekKu Customer",
+    "slug": "ojekku-customer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "android": {
+      "package": "com.ojekku.customer",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#00AA13"
+      },
+      "config": {
+        "googleMaps": {
+          "apiKey": "YOUR_GOOGLE_MAPS_API_KEY"
+        }
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "INTERNET"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "OjekKu Customer membutuhkan izin lokasi untuk menentukan titik jemput dan tujuan di Google Maps."
+        }
+      ]
+    ]
+  }
+}

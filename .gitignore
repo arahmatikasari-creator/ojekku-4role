@@ -1,0 +1,15 @@
+# Laravel
+/web-laravel/vendor/
+/web-laravel/node_modules/
+/web-laravel/.env
+/web-laravel/database/*.sqlite
+
+# React Native Apps & APKs
+/app-customer/node_modules/
+/app-customer/android/
+/app-customer/.expo/
+/app-driver/node_modules/
+/app-driver/android/
+/app-driver/.expo/
+/*.apk
+/apk-tmp/
